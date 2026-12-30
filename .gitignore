@@ -1,0 +1,9 @@
+# Ignore locally uploaded user item photos while keeping the folder
+uploads/items/*
+!uploads/items/.gitkeep
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
